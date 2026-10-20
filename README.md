@@ -4,9 +4,11 @@ Projeto computacional da disciplina **C318 - Fundamentos de Machine Learning**
 
 | Integrante | Nome | Curso | Matrícula |
 |---|---|---|---|
-| 1 | João Marcos Cassemiro Delfino | GES | 288 |
-| 2 | Pedro Vilas Boas Vasconcelos | GES | 437 |
-| 3 | Thomas Victor Dias Carvalho | GES | 438 |
+| 1 | Felipe Santos de Souza | GES | 222 |
+| 2 | João Marcos Cassemiro Delfino | GES | 288 |
+| 3 | Pedro Vilas Boas Vasconcelos | GES | 437 |
+| 4 | Thomas Victor Dias Carvalho | GES | 438 |
+
 
 ## Problema de negócio
 
